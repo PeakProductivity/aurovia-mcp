@@ -44,5 +44,6 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/PeakProductivity/aurovia-mcp.git"
-  }
+  },
+  "mcpName": "io.github.PeakProductivity/aurovia-mcp"
 }

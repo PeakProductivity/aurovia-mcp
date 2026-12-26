@@ -8,23 +8,5 @@
   "repository": {
     "url": "https://github.com/PeakProductivity/aurovia-mcp",
     "source": "github"
-  },
-  "packages": [
-    {
-      "registryType": "npm",
-      "identifier": "@aurovia/integration",
-      "version": "1.0.0",
-      "transport": {
-        "type": "stdio"
-      },
-      "environmentVariables": [
-        {
-          "name": "AUROVIA_API_KEY",
-          "description": "Revocable API key generated in Aurovia Extension Settings > API Access",
-          "isRequired": true,
-          "isSecret": true
-        }
-      ]
-    }
-  ]
+  }
 }

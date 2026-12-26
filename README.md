@@ -46,7 +46,7 @@ Project names and stream IDs are matched as whole identities, not overlapping wo
    `AUROVIA_ENV_MASTER` file when set. This keeps the key out of shell arguments.
    Do not pass an API key as a command-line argument:
    ```bash
-   AUROVIA_API_KEY="YOUR_KEY" npx -y @aurovia/integration
+   AUROVIA_API_KEY="YOUR_KEY" npx -y github:PeakProductivity/aurovia-mcp
    ```
 
    The installer writes an absolute Node executable into the generated Claude
