@@ -1,0 +1,48 @@
+{
+  "name": "@aurovia/integration",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Claude Code, Codex, and MCP integration for Aurovia - track task focus and manage work from your editor.",
+  "scripts": {
+    "setup": "node install.mjs",
+    "start": "node mcp-server/index.mjs"
+  },
+  "bin": {
+    "integration": "install.mjs",
+    "aurovia-integration": "install.mjs",
+    "aurovia-setup": "install.mjs",
+    "aurovia-mcp": "mcp-server/index.mjs"
+  },
+  "files": [
+    "install.mjs",
+    "security.mjs",
+    "hooks/",
+    "mcp-server/",
+    "README.md"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  },
+  "homepage": "https://getaurovia.com/agents",
+  "bugs": {
+    "url": "https://github.com/PeakProductivity/aurovia-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "codex",
+    "mcp",
+    "productivity",
+    "worklog",
+    "time-tracking"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PeakProductivity/aurovia-mcp.git"
+  }
+}

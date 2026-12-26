@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.PeakProductivity/aurovia-mcp",
+  "title": "Aurovia MCP Server - Mission Control for AI Coding Agents",
+  "description": "Live Chrome new-tab Mission Control, parallel project streams, and Pomodoro time tracking for AI coding agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getaurovia.com/agents",
+  "repository": {
+    "url": "https://github.com/PeakProductivity/aurovia-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@aurovia/integration",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "AUROVIA_API_KEY",
+          "description": "Revocable API key generated in Aurovia Extension Settings > API Access",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
