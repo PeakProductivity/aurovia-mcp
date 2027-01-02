@@ -1,5 +1,7 @@
 # Aurovia editor integration
 
+[![Aurovia MCP Server](https://glama.ai/mcp/servers/PeakProductivity/aurovia-mcp/badge)](https://glama.ai/mcp/servers/PeakProductivity/aurovia-mcp)
+
 Automatically log your coding time and manage tasks from Claude Code, OpenAI Codex, Antigravity, Gemini CLI, Cursor, Windsurf, or any MCP-compatible IDE.
 
 ## Supported Agents & Editors
