@@ -1,5 +1,7 @@
 # Aurovia MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-peakproductivity-aurovia-mcp-12fe8ab8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-peakproductivity-aurovia-mcp-12fe8ab8)
+
 An MCP server that gives Claude Code, Codex, and other MCP clients the ability to log work and manage tasks in Aurovia.
 
 ## Usage
